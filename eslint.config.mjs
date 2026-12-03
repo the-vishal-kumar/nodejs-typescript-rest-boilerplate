@@ -1,4 +1,4 @@
-// ESLint 9 flat config (migrated from .eslintrc.json, same rule set).
+// ESLint flat config (migrated from .eslintrc.json, same rule set).
 import tseslint from 'typescript-eslint';
 import prettierRecommended from 'eslint-plugin-prettier/recommended';
 
