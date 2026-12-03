@@ -2,6 +2,10 @@ version: 2
 updates:
   - package-ecosystem: npm
     directory: /
+    # ts-jest 29 accepts typescript >=4.3 <7; drop this once ts-jest supports 7.
+    ignore:
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
     schedule:
       interval: weekly
     groups:
