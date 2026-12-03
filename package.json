@@ -66,5 +66,11 @@
   "engines": {
     "npm": ">=10",
     "node": ">=22"
+  },
+  "overrides": {
+    "glob": "^14.0.6",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
