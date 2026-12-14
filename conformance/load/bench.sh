@@ -116,7 +116,7 @@ if [[ -f go.mod ]]; then
   module=$(awk '/^module /{print $2}' go.mod)
   deps_direct=$(awk '/^require \(/{b=1; next} b && /^\)/{b=0} b && !/\/\/ indirect/ && NF {n++} /^require [^(]/ && !/\/\/ indirect/ {n++} END {print n+0}' go.mod)
   deps_total=$(docker run --rm -v "$PWD:/src:ro" -w /src -e GOFLAGS='-mod=mod -buildvcs=false' -e GOCACHE=/tmp/gocache -e GOPATH=/tmp/gopath \
-    golang:1.27.4-bookworm go list -deps -f '{{with .Module}}{{.Path}}{{end}}' "${GO_MAIN:-./...}" |
+    golang:1.27.5-bookworm go list -deps -f '{{with .Module}}{{.Path}}{{end}}' "${GO_MAIN:-./...}" |
     sort -u | grep -v -x "$module" | grep -c .)
 else
   deps_direct=$(jq '.dependencies // {} | length' package.json)
