@@ -103,3 +103,7 @@ Configuration lives in [`.env.sample`](./.env.sample); `make up` copies it to `.
 ## License
 
 [MIT](./LICENSE), Vishal Kumar.
+
+## About
+
+Created and maintained by [Vishal Kumar](https://thevishalkumar.com). I write about engineering at [funGyaan](https://fungyaan.com).
